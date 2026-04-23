@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AkiTech | Learn Coding & Programming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">AkiTech</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#online-learning">Online Learning</a>
+        <a href="#campuses">Campuses</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Learn. Build. Launch.</p>
+          <h1>Grow your tech career with <span>AkiTech</span></h1>
+          <p>Interactive coding bootcamps, flexible online classes, expert mentorship, and local campuses designed for beginners and experienced developers.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#courses">Explore Courses</a>
+            <a class="btn btn-secondary" href="#contact">Get Started</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="stat-card">
+            <p>120+</p>
+            <span>Live classes</span>
+          </div>
+          <div class="stat-card accent">
+            <p>95%</p>
+            <span>Job placement</span>
+          </div>
+          <div class="stat-card">
+            <p>5 campuses</p>
+            <span>Worldwide</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overview container" id="about">
+      <div class="section-intro">
+        <p class="eyebrow">About AkiTech</p>
+        <h2>Hands-on coding education for every learning style</h2>
+        <p>From self-paced online classes to immersive physical bootcamps, AkiTech delivers practical training in web development, AI, data science, and mobile apps. Learn with expert instructors, real projects, and career-focused support.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>Online Classes</h3>
+          <p>Live sessions, on-demand video libraries, and progress tracking for remote learners.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Physical Bootcamps</h3>
+          <p>In-person labs, team workshops, and campus mentorship in modern learning centers.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Mentorship</h3>
+          <p>One-on-one guidance from industry experts to keep you on track and career-ready.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Career Support</h3>
+          <p>Resume reviews, interview prep, and employer networking to help you secure your next role.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="courses-section" id="courses">
+      <div class="container section-header">
+        <p class="eyebrow">Featured Courses</p>
+        <h2>Learn the skills employers want</h2>
+      </div>
+      <div class="course-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="data">Data Science</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+      <div class="container courses-grid" id="coursesGrid">
+        <article class="course-card" data-category="web">
+          <h3>Full Stack Web Development</h3>
+          <p>Build modern websites and apps using HTML, CSS, JavaScript, and server-side frameworks.</p>
+          <span>Online + Campus</span>
+        </article>
+        <article class="course-card" data-category="data">
+          <h3>Data Science Bootcamp</h3>
+          <p>Learn Python, analytics, visualization, and machine learning tools for real-world data work.</p>
+          <span>Online</span>
+        </article>
+        <article class="course-card" data-category="ai">
+          <h3>AI & Machine Learning</h3>
+          <p>Master neural networks, predictive models, and AI system design with hands-on projects.</p>
+          <span>Online + Campus</span>
+        </article>
+        <article class="course-card" data-category="mobile">
+          <h3>Mobile App Development</h3>
+          <p>Create native and cross-platform apps using Flutter, React Native, and best practices.</p>
+          <span>Online</span>
+        </article>
+        <article class="course-card" data-category="web">
+          <h3>Programming Fundamentals</h3>
+          <p>Start with coding basics, algorithms, version control, and collaborative development workflows.</p>
+          <span>Online + Campus</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="online-learning container" id="online-learning">
+      <div class="section-header">
+        <p class="eyebrow">Online Learning</p>
+        <h2>Tools and features for remote learners</h2>
+      </div>
+      <div class="learning-grid">
+        <article class="learning-card">
+          <h3>Live Classes</h3>
+          <p>Interact with instructors in real time during weekly sessions and labs.</p>
+        </article>
+        <article class="learning-card">
+          <h3>Video Library</h3>
+          <p>Access recorded lessons, code walkthroughs, and project tutorials anytime.</p>
+        </article>
+        <article class="learning-card">
+          <h3>Student Portal</h3>
+          <p>Track progress, submit assignments, and connect with peers from one dashboard.</p>
+        </article>
+        <article class="learning-card">
+          <h3>Industry Certificates</h3>
+          <p>Earn digital badges and certificates to showcase skills to employers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="campuses container" id="campuses">
+      <div class="section-header">
+        <p class="eyebrow">Physical Campuses</p>
+        <h2>Study in modern classrooms near you</h2>
+      </div>
+      <div class="campus-grid">
+        <article class="campus-card">
+          <h3>New York</h3>
+          <p>Downtown campus with coding labs, mentorship rooms, and weekly networking events.</p>
+        </article>
+        <article class="campus-card">
+          <h3>San Francisco</h3>
+          <p>West Coast location focused on startups, product design, and career readiness.</p>
+        </article>
+        <article class="campus-card">
+          <h3>London</h3>
+          <p>European campus with immersive workshops and employer demo days.</p>
+        </article>
+      </div>
+      <div class="map-card">
+        <h3>Visit a campus or learn from home</h3>
+        <p>Find the closest AkiTech location and choose the learning path that fits your schedule.</p>
+      </div>
+    </section>
+
+    <section class="instructors container" id="instructors">
+      <div class="section-header">
+        <p class="eyebrow">Meet the Team</p>
+        <h2>Industry experts guiding every class</h2>
+      </div>
+      <div class="team-grid">
+        <article class="team-card">
+          <h3>Alex Chen</h3>
+          <p>Lead Web Instructor</p>
+        </article>
+        <article class="team-card">
+          <h3>Priya Rao</h3>
+          <p>Data Science Mentor</p>
+        </article>
+        <article class="team-card">
+          <h3>Jordan Lee</h3>
+          <p>AI Program Director</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials container" id="testimonials">
+      <div class="section-header">
+        <p class="eyebrow">Student Success</p>
+        <h2>What our learners say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <p>"AkiTech helped me move from beginner to full-time developer in six months. The mentorship and projects were amazing."</p>
+          <span>— Maya, Frontend Developer</span>
+        </article>
+        <article class="testimonial-card">
+          <p>"The online portal was easy to use and the campus sessions made learning so much more interactive."</p>
+          <span>— Daniel, Data Analyst</span>
+        </article>
+        <article class="testimonial-card">
+          <p>"I landed my first AI role after completing the machine learning course and interview coaching."</p>
+          <span>— Ava, AI Engineer</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="pricing container" id="pricing">
+      <div class="section-header">
+        <p class="eyebrow">Pricing Plans</p>
+        <h2>Flexible plans for individuals and teams</h2>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <h3>Starter</h3>
+          <p>Online course access, community support, and certificate.</p>
+          <span>$299</span>
+          <ul>
+            <li>Self-paced access</li>
+            <li>Video library</li>
+            <li>Student portal</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Enroll</a>
+        </article>
+        <article class="pricing-card featured">
+          <h3>Pro</h3>
+          <p>Live workshops, mentorship, and career support for faster growth.</p>
+          <span>$699</span>
+          <ul>
+            <li>Live classes</li>
+            <li>Mentor sessions</li>
+            <li>Career coaching</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Enroll</a>
+        </article>
+        <article class="pricing-card">
+          <h3>Campus</h3>
+          <p>Full access to in-person bootcamps, labs, and network events.</p>
+          <span>$999</span>
+          <ul>
+            <li>Physical campus access</li>
+            <li>Job networking</li>
+            <li>Project showcase</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Enroll</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq container" id="faq">
+      <div class="section-header">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-grid">
+        <article class="faq-card">
+          <h3>Can I switch between online and campus learning?</h3>
+          <p>Yes. Most programs offer hybrid options so you can move between remote and in-person learning.</p>
+        </article>
+        <article class="faq-card">
+          <h3>Are there payment plans available?</h3>
+          <p>We offer monthly installments and scholarships for qualifying learners.</p>
+        </article>
+        <article class="faq-card">
+          <h3>What career support is included?</h3>
+          <p>Resume reviews, interview prep, portfolio guidance, and employer introductions are part of our Pro and Campus plans.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <div class="section-header">
+        <p class="eyebrow">Contact</p>
+        <h2>Ready to start your coding journey?</h2>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals" required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+        <div class="newsletter-card">
+          <h3>Join the newsletter</h3>
+          <p>Get course updates, industry tips, and campus news delivered each week.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+            <button class="btn btn-secondary" type="submit">Subscribe</button>
+            <p class="form-status" id="newsletterStatus"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AkiTech. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
